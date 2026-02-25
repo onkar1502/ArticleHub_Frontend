@@ -23,13 +23,13 @@ frontend/
 ```
 
 ## 🤖 AI Usage
-- **AI Tools Used**: ChatGPT, Cursor for UI/UX ideas and component structure.
+- **AI Tools Used**: ChatGPT, Antigravity for UI design and component logic.
 - **Where AI Helped**:
-  - Designing the glassmorphism CSS design system.
-  - Setting up the TipTap editor configuration.
-  - Implementing the "Improve with AI" logic on the frontend.
-  - Structuring the search and filter UI components.
-- **Manual Review**: Refined the responsive layouts, button micro-animations, and form validation manually.
+  - Designing the modern Glassmorphism UI and global CSS system.
+  - Setting up the complex TipTap editor configuration.
+  - Refactoring state management using the React Context API.
+  - Implementing responsive design patterns across all pages.
+- **Manual Review**: Refined CSS micro-animations and final component alignment manually for a premium feel.
 
 ## 🛠️ Setup Instructions
 1. **Prerequisites**: Node.js.
